@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Art Odyssey | The Renaissance</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Canvas for Dust Particles (now more like subtle ink dust) -->
+    <canvas id="dust-canvas"></canvas>
+
+    <!-- Vintage Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <main class="smooth-scroll-wrapper">
+
+        <!-- HEADER (Newspaper Style) -->
+        <header class="newspaper-header">
+            <div class="header-top">
+                <span>VOL. I ... NO. 1</span>
+                <span>FLORENCE, ITALY</span>
+                <span>PRICE: ONE FLORIN</span>
+            </div>
+            <h1 class="hero-title gsap-reveal">THE GREAT ART ODYSSEY</h1>
+            <div class="header-bottom">
+                <span>THE REBIRTH OF ART, IDEAS, AND IMAGINATION</span>
+            </div>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h2 class="hero-subtitle gsap-reveal">The Renaissance</h2>
+                <p class="hero-desc gsap-reveal">Explore the era that transformed art, science, and human creativity forever.</p>
+                <div class="hero-buttons gsap-reveal">
+                    <button class="btn-primary" onclick="gsap.to(window, {duration: 1, scrollTo: '#what-is'})">Explore the Era</button>
+                    <button class="btn-secondary" onclick="gsap.to(window, {duration: 1.5, scrollTo: '#gallery'})">Start the Odyssey</button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <p>Scroll to Explore</p>
+            </div>
+        </section>
+
+        <!-- WHAT WAS THE RENAISSANCE -->
+        <section id="what-is" class="what-section">
+            <div class="section-header">
+                <h2 class="cinzel-title">A Rebirth of Culture</h2>
+                <div class="divider-art"></div>
+            </div>
+            
+            <div class="cards-container">
+                <div class="info-card gs-fade-up">
+                    <h3>Origins</h3>
+                    <p>Began in Italy during the XIV century, sparking a cultural revolution.</p>
+                </div>
+                <div class="info-card gs-fade-up">
+                    <h3>Realism</h3>
+                    <p>Artists focused on realism, human anatomy, and groundbreaking perspective.</p>
+                </div>
+                <div class="info-card gs-fade-up">
+                    <h3>Humanism</h3>
+                    <p>A philosophy that emphasized human potential, science, and creativity.</p>
+                </div>
+            </div>
+            
+            <div class="floating-keywords">
+                <span class="kw gs-float">Florence</span>
+                <span class="kw gs-float">Perspective</span>
+                <span class="kw gs-float">Anatomy</span>
+                <span class="kw gs-float">Classicism</span>
+            </div>
+        </section>
+
+        <!-- TIMELINE SECTION -->
+        <section id="timeline" class="timeline-section">
+            <div class="section-header">
+                <h2 class="cinzel-title">The March of Time</h2>
+                <div class="divider-art"></div>
+            </div>
+            
+            <div class="timeline-wrapper">
+                <div class="timeline-line"></div>
+                <div class="timeline-item gs-slide-in">
+                    <div class="tl-node"></div>
+                    <div class="tl-content">
+                        <h3>MCCCs — Early Renaissance</h3>
+                        <p>Florence emerges as the cultural and financial center of Italy.</p>
+                    </div>
+                </div>
+                <div class="timeline-item gs-slide-in">
+                    <div class="tl-node"></div>
+                    <div class="tl-content">
+                        <h3>MCDLs — Printing & Growth</h3>
+                        <p>The printing press accelerates the spread of art and science across Europe.</p>
+                    </div>
+                </div>
+                <div class="timeline-item gs-slide-in">
+                    <div class="tl-node"></div>
+                    <div class="tl-content">
+                        <h3>MDs — High Renaissance</h3>
+                        <p>The golden age featuring Leonardo, Michelangelo, and Raphael.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEGENDS OF THE RENAISSANCE -->
+        <section id="legends" class="legends-section">
+            <div class="section-header">
+                <h2 class="cinzel-title">Legends of the Era</h2>
+                <div class="divider-art"></div>
+            </div>
+
+            <div class="artist-cards">
+                <div class="artist-card gs-scale-up" style="background-image: url('Screenshot 2026-05-27 192505.png');">
+                    <div class="ac-content">
+                        <h3>Leonardo da Vinci</h3>
+                        <p class="ac-desc">The ultimate Renaissance man. Combined science and art seamlessly.</p>
+                        <ul class="ac-facts">
+                            <li>Painted the Mona Lisa</li>
+                            <li>Designed futuristic inventions</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Michelangelo kept with original Unsplash image as requested -->
+                <div class="artist-card gs-scale-up" style="background-image: url('https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?q=80&w=800&auto=format&fit=crop');">
+                    <div class="ac-content">
+                        <h3>Michelangelo</h3>
+                        <p class="ac-desc">Master sculptor and painter, famous for his intense, muscular figures.</p>
+                        <ul class="ac-facts">
+                            <li>Created the Statue of David</li>
+                            <li>Painted the Sistine Chapel</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="artist-card gs-scale-up" style="background-image: url('Screenshot 2026-05-27 192528.png');">
+                    <div class="ac-content">
+                        <h3>Raphael</h3>
+                        <p class="ac-desc">Known for clarity of form and ease of composition.</p>
+                        <ul class="ac-facts">
+                            <li>Painted The School of Athens</li>
+                            <li>Master of sweet, serene Madonnas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MASTERPIECES GALLERY -->
+        <section id="gallery" class="gallery-section">
+            <div class="section-header">
+                <h2 class="cinzel-title">Masterpieces</h2>
+                <div class="divider-art"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item gs-stagger" onclick="openModal('Artwork I', 'Renaissance Artist', 'MDs', 'A masterpiece from the era.', 'Screenshot 2026-05-27 192548.png')">
+                    <img src="Screenshot 2026-05-27 192548.png" alt="Artwork I" loading="lazy">
+                    <div class="gi-overlay"><span>View Details</span></div>
+                </div>
+                <div class="gallery-item gs-stagger" onclick="openModal('Artwork II', 'Renaissance Artist', 'MDs', 'A masterpiece from the era.', 'Screenshot 2026-05-27 192606.png')">
+                    <img src="Screenshot 2026-05-27 192606.png" alt="Artwork II" loading="lazy">
+                    <div class="gi-overlay"><span>View Details</span></div>
+                </div>
+                <div class="gallery-item gs-stagger" onclick="openModal('Artwork III', 'Renaissance Artist', 'MDs', 'A masterpiece from the era.', 'Screenshot 2026-05-27 192629.png')">
+                    <img src="Screenshot 2026-05-27 192629.png" alt="Artwork III" loading="lazy">
+                    <div class="gi-overlay"><span>View Details</span></div>
+                </div>
+                <div class="gallery-item gs-stagger" onclick="openModal('Artwork IV', 'Renaissance Artist', 'MDs', 'A masterpiece from the era.', 'Screenshot 2026-05-27 192651.png')">
+                    <img src="Screenshot 2026-05-27 192651.png" alt="Artwork IV" loading="lazy">
+                    <div class="gi-overlay"><span>View Details</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RENAISSANCE INNOVATIONS -->
+        <section id="innovations" class="innovations-section">
+            <div class="parallax-bg-inno" style="background-image: url('Screenshot 2026-05-27 192606.png'); background-size: contain; background-repeat: no-repeat; background-position: center;"></div>
+            <div class="inno-content">
+                <h2 class="cinzel-title">Ideas & Discoveries</h2>
+                <p>The intersection of science, architecture, and art.</p>
+                <div class="sketch-diagram gs-sketch">
+                    <img src="Screenshot 2026-05-27 192707.png" alt="Sketch" class="vitruvian" loading="lazy">
+                </div>
+                <div class="inno-grid">
+                    <div class="inno-item">Linear Perspective</div>
+                    <div class="inno-item">Anatomical Accuracy</div>
+                    <div class="inno-item">Classical Architecture</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DID YOU KNOW -->
+        <section id="fun-facts" class="facts-section">
+            <div class="section-header">
+                <h2 class="cinzel-title">Did You Know?</h2>
+                <div class="divider-art"></div>
+            </div>
+            
+            <div class="facts-container">
+                <div class="fact-card">
+                    <div class="fact-inner">
+                        <div class="fact-front">Secret Anatomy</div>
+                        <div class="fact-back">Artists secretly dissected human bodies to perfectly understand muscles and bone structures.</div>
+                    </div>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-inner">
+                        <div class="fact-front">The Word "Renaissance"</div>
+                        <div class="fact-back">It literally means "Rebirth" in French, referring to the revival of ancient Greek and Roman culture.</div>
+                    </div>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-inner">
+                        <div class="fact-front">Rich Patrons</div>
+                        <div class="fact-back">Powerful families like the Medici funded artists, acting as the ultimate influencers of their time.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="museum-footer">
+            <div class="footer-content">
+                <h2 class="cinzel-title">The Great Art Odyssey</h2>
+                <div class="divider-art"></div>
+                <p>Created for Gyan Manthan Exhibition</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- MODAL -->
+    <div id="art-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Artwork" loading="lazy">
+                </div>
+                <div class="modal-text">
+                    <h2 id="modal-title" class="cinzel-title"></h2>
+                    <h3 id="modal-artist"></h3>
+                    <p id="modal-year" class="year-badge"></p>
+                    <p id="modal-desc" class="cormorant-text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
